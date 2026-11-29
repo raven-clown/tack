@@ -6,7 +6,7 @@ require (
 	github.com/danielgtaylor/huma/v2 v2.41.0
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-playground/validator/v10 v10.30.6
-	github.com/labstack/echo/v4 v4.16.5
+	github.com/labstack/echo/v4 v4.16.6
 	github.com/raven-clown/tack v0.6.3
 )
 
