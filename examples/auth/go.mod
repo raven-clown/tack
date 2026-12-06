@@ -3,7 +3,7 @@ module github.com/raven-clown/tack/examples/auth
 go 1.26.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/raven-clown/tack v0.3.0
 	golang.org/x/crypto v0.59.0
 )
